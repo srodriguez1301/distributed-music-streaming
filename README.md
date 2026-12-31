@@ -2,7 +2,7 @@
 
 A university engineering project that implements a distributed audio-streaming platform using **Python, ZeroC Ice 3.7, IceStorm and GStreamer**. Its purpose is to explore communication between remote components, session-based access control, and event-driven service discovery.
 
-> Individual laboratory project — Distributed Systems, University of Castilla-La Mancha (UCLM), academic year 2025–2026. This is a portfolio copy of an academic implementation, not a production streaming service. Publication of the source remains subject to permission from the course authors.
+> Individual laboratory project — Distributed Systems, University of Castilla-La Mancha (UCLM), academic year 2025–2026. This is a portfolio copy of an academic implementation, not a production streaming service. 
 
 ## Highlights
 
