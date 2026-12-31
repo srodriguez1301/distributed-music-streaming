@@ -1,0 +1,34 @@
+--- a/media_server.py
++++ b/media_server.py
+@@ -395,7 +395,7 @@
+     proxy = adapter.add(servant, ic.stringToIdentity(identity_str))
+ 
+ 
+-    finder_adapter = ic.createObjectAdapter("")
++    finder_adapter = ic.createObjectAdapterWithEndpoints("FinderAdapter", "tcp -h 127.0.0.1")
+     finder_servant = MediaFinderI(servant, proxy)
+     finder_proxy = finder_adapter.addWithUUID(finder_servant)
+     finder_adapter.activate()
+--- a/media_control.py
++++ b/media_control.py
+@@ -62,7 +62,7 @@
+     adapter.activate()
+ 
+     print("Searching MediaServer using Finder...")
+-    finder_pub.find_playlist("Portal2-vol2", listener_proxy)
++    finder_pub.find_playlist("demo-playlist", listener_proxy)
+     sleep(2)
+ 
+     if listener.found_servers:
+--- a/media_directory.py
++++ b/media_directory.py
+@@ -94,3 +94,9 @@
+     logger.info("MediaDirectory running")
+     ic.waitForShutdown()
+ 
++
++if __name__ == '__main__':
++    if len(sys.argv) < 2:
++        sys.exit('Usage: media_directory.py <config-file>')
++    with Ice.initialize(sys.argv[1]) as ic:
++        main(ic)

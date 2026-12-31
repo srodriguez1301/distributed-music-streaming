@@ -1,0 +1,8 @@
+{
+  "id": "demo-playlist",
+  "name": "Local silent test tracks",
+  "description": "Generated non-musical audio for testing playback and track transitions.",
+  "owner": "Demo",
+  "created_at": "01-01-2025",
+  "track_ids": ["demo-1.mp3", "demo-2.mp3"]
+}
