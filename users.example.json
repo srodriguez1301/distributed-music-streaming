@@ -1,0 +1,10 @@
+{
+  "user": {
+    "fullname": "Local Demo User",
+    "email": "demo@example.invalid",
+    "is_premium": false,
+    "created_at": "2025-01-01T00:00:00Z",
+    "salt": "17f79f87edb5caa9",
+    "digest": "3aaafb22762a580984b2742cc5c2565e"
+  }
+}

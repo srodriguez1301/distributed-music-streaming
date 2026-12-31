@@ -1,0 +1,30 @@
+# Personal and local configuration
+STUDENT
+users.json
+.env
+.env.*
+!.env.example
+*.local.config
+# Local media and demo fixtures
+/media/
+/test/media/
+*.mp3
+*.wav
+*.zip
+# IceStorm local data
+/icestorm-db/
+# Python / tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+spotifice_v*_ice.py
+Spotifice/
+Spotifice_ice/
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
